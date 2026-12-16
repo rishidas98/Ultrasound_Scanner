@@ -1,5 +1,5 @@
 # Ultrasound_Scanner
-Kintex-7 FPGA based ultrasound Scanner
+Kintex-7 FPGA based ultrasound Scanner is 
 An FPGA-based ultrasound imaging system that uses high-frequency sound waves to produce real-time images of internal structures.
 # Working Principle
 
